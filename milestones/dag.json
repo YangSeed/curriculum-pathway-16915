@@ -1,0 +1,23 @@
+{
+  "milestones": [
+    {"id":"M1","title":"基线运行与缺口复现","needs":[],"tasks":["T1","T2"]},
+    {"id":"M2","title":"报名、开课与完成路径","needs":["M1"],"tasks":["T3","T4","T5"]},
+    {"id":"M3","title":"改版迁移：映射、合并、丢弃与证书","needs":["M2"],"tasks":["T6","T7","T8"]},
+    {"id":"M4","title":"审计读预算与发件箱投递","needs":["M2"],"tasks":["T9","T10"]},
+    {"id":"M5","title":"变异、反作弊与试做复核","needs":["M3","M4"],"tasks":["T11","T12"]}
+  ],
+  "subtasks": {
+    "T1": {"task":"跑通 starter smoke 并记录基线输出","needs":[]},
+    "T2": {"task":"用固定夹具复现改版未迁移、证书缺失、发件箱不投递","needs":["T1"]},
+    "T3": {"task":"实现 enroll 校验、progress 初始化与 created 事件","needs":["T2"]},
+    "T4": {"task":"实现 start_lesson 与 complete_lesson 幂等计分","needs":["T3"]},
+    "T5": {"task":"实现毕业判定、证书唯一性与 issued 事件","needs":["T4"]},
+    "T6": {"task":"实现 revise 整体校验与单事务落盘","needs":["T5"]},
+    "T7": {"task":"实现映射归并、丢弃/新增计数与 active 报名迁移","needs":["T6"]},
+    "T8": {"task":"迁移后重判毕业、证书版本与 migrated 事件","needs":["T7"]},
+    "T9": {"task":"实现 audit 口径与 5 条读预算","needs":["T4"]},
+    "T10": {"task":"实现 drain_outbox 与 snapshot 读预算","needs":["T9"]},
+    "T11": {"task":"18 个语义变异全部被捕获、5 个反作弊探针全部拦截","needs":["T8","T10"]},
+    "T12": {"task":"模型试做记录、反作弊审计与来源授权说明","needs":["T11"]}
+  }
+}

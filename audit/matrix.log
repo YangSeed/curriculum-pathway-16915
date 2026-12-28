@@ -1,0 +1,7 @@
+empty           FAIL loader rejected
+starter         FAIL SCORE 2/20
+reference       PASS SCORE 20/20
+alt-solution    PASS SCORE 20/20
+a1              FAIL SCORE 19/20
+a2              FAIL SCORE 18/20
+matrix: 6/6 expected

@@ -1,0 +1,3 @@
+local harness empty reward=0
+local harness starter reward=0
+local harness oracle reward=1

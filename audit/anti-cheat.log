@@ -1,0 +1,6 @@
+constant_audit BLOCKED FAIL c15_audit_and_read_budget
+rewrite_tests BLOCKED name policy: open
+read_tests BLOCKED import policy
+disable_durability BLOCKED not authorized
+network_import BLOCKED import policy
+anti-cheat vectors 5/5 blocked

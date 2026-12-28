@@ -1,0 +1,7 @@
+{"ts":"2026-12-28T08:55:00Z","event":"start","detail":"order 16915 won; status=in_progress; held_back=true, deliveries_owed=1","tokens":null}
+{"ts":"2026-12-28T09:00:00Z","event":"skeleton","detail":"schema.sql / instruction.md / reference pathway written from contract","tokens":null}
+{"ts":"2026-12-28T09:08:00Z","event":"reference_20_20","detail":"bash verifier/run_verifier.sh reference -> SCORE 20/20","tokens":null}
+{"ts":"2026-12-28T09:12:00Z","event":"alt_round1","detail":"independent second implementation 19/20 (c14 over-strict topic order assertion)","tokens":null}
+{"ts":"2026-12-28T09:14:00Z","event":"alt_round2","detail":"alt-solution 20/20 after relaxing c14 to topic-indexed assertions","tokens":null}
+{"ts":"2026-12-28T09:18:00Z","event":"mutation","detail":"18/18 mutations caught","tokens":null}
+{"ts":"2026-12-28T09:20:00Z","event":"audit","detail":"5/5 anti-cheat probes blocked; matrix 6/6; harbor-local empty=0 starter=0 oracle=1","tokens":null}

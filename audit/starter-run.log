@@ -1,0 +1,21 @@
+FAIL c01_prepare_indexes [('enrollment_id', 'lesson_id'), ('enrollment_id', 'lesson_id')]
+PASS c02_enroll_basic
+FAIL c03_enroll_invalid {'error': 'IntegrityError', 'detail': 'UNIQUE constraint failed: enrollments.enrollment_id', 'leaked': False}
+FAIL c04_start_lesson {'error': 'INVALID'}
+FAIL c05_complete_credits_idempotent {'enrollment_id': 'e1', 'graduated': False, 'eligible': False, 'credits': 2, 'certificates': 0}
+FAIL c06_graduation_and_certificate {'enrollment_id': 'e1', 'graduated': False, 'eligible': False, 'credits': 3, 'certificates': 0}
+FAIL c07_not_graduated_without_requirements {'enrollment_id': 'e1', 'graduated': False, 'eligible': False, 'credits': 2, 'certificates': 0}
+PASS c08_revise_validation
+FAIL c09_revise_mapping_merge_drop_add {'error': 'INVALID'}
+FAIL c10_revise_merge_rules [('l1', 'completed', 3), ('l2', 'pending', 0), ('l3', 'pending', 0)]
+FAIL c11_revise_dropped_credits_excluded {'error': 'INVALID'}
+FAIL c12_revise_certificate_uniqueness {'enrollment_id': 'e1', 'graduated': False, 'eligible': False, 'credits': 3, 'certificates': 0}
+FAIL c13_revise_multiple_enrollments {'enrollment_id': 'e3', 'graduated': False, 'eligible': False, 'credits': 2, 'certificates': 0}
+FAIL c14_revise_event_payloads KeyError: 'eligible'
+FAIL c15_audit_and_read_budget {'enrollment_id': 'e1', 'course_id': 'c1', 'version': 1, 'status': 'active'}
+FAIL c16_drain_outbox KeyError: 'events'
+FAIL c17_snapshot_and_read_budget {'error': 'INVALID'}
+FAIL c18_invalid_calls_leave_no_state 
+FAIL c19_parallel_enroll_and_complete 
+FAIL c20_runbook_structure 
+SCORE 2/20
